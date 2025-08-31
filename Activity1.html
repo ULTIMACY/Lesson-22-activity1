@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javaScript Objects</title>
+    </head>
+
+    <body>
+        <h1 id="result"></h1>
+        <h1 id="result2"></h1>
+        
+        <script>
+
+            var player = {
+                name : "Christiano Ronaldo",
+                age : 38,
+                nationality : "Portuguese",
+                clubs : ["Al Nassr", "Barcelona" , "Spain"]
+                
+            }
+            document.getElementById("result").innerHTML = player.clubs[0]
+            player.nationality = "Italian"
+            document.getElementById("result2").innerHTML = player.nationality
+
+
+            console.log(Object.keys(player))
+            console.log(Object.values(player))
+            console.log(Object.entries(player))
+
+            console.log(player.hasOwnProperty("age"))
+
+
+            var footballclubs = player.clubs
+
+            for (var i = 0; i < footballclubs.length; i++) {
+                var text = "Ronaldo has played for " + footballclubs[i] + "<br>"
+                document.write(text)
+            }
+            
+            document.write("<br>")
+            var clubs = ["Argentina", "Brazil", "Spain", "Portugal", "Italy"]
+            
+
+            for (var i = clubs.length - 1; i >= 0; i--) {
+                var text = "Ronaldo has played for " + clubs[i] + "<br>"
+                document.write(text)
+            }
+
+
+        </script>
+    </body>
+</html>
